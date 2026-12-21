@@ -1,0 +1,6 @@
+{
+ "source": "M. Egorov, Eliminating impermanent loss by leveraged liquidity (12 June 2025), figure files 7-xyk-fee-APY (Fig. 3), lvr-naive (Fig. 7a), lvr-amm (Fig. 7b) of the repository yield-basis/yb-paper at its commit of 13 June 2025. Values were read off the published figures by eye; they carry a reading error of about 0.0005 on the flat parts and more on the steep parts.",
+ "fig3": {"0.0005": 0.0187, "0.001": 0.023, "0.003": 0.028, "0.01": 0.0296, "0.02": 0.0303, "0.05": 0.031, "0.07": 0.0318, "0.12": 0.026},
+ "fig7b": {"0.0005": 0.0618, "0.001": 0.0590, "0.002": 0.0565, "0.005": 0.0554, "0.01": 0.0562, "0.02": 0.0565, "0.03": 0.0595, "0.05": 0.066, "0.07": 0.072, "0.1": 0.064, "0.14": 0.075, "0.2": 0.094},
+ "fig7a": {"at_0.001": 0.076, "plateau_low": 0.055, "plateau_high": 0.065, "plateau_from": 0.01, "plateau_to": 0.15, "at_0.7": 0.16}
+}

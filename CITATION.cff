@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this companion when using the research code."
+title: "Yield Basis: Leveraged liquidity research companion"
+type: software
+authors:
+  - family-names: "Loughran"
+    given-names: "Patrick S J"
+version: 0.1.0
+license: MIT

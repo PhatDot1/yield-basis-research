@@ -1,0 +1,13 @@
+private/
+data/raw/
+scratch/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+uv.lock
+paper/*.aux
+paper/*.log
+paper/*.out
+lean/.lake/

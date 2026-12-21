@@ -1,0 +1,347 @@
+{
+ "seed": 20261216,
+ "t1_constant_product": [
+  {
+   "steps": 100,
+   "worst_abs_error_20_paths": 0.003064559594127658
+  },
+  {
+   "steps": 1000,
+   "worst_abs_error_20_paths": 0.0002235825509879774
+  },
+  {
+   "steps": 10000,
+   "worst_abs_error_20_paths": 1.3799581737694577e-05
+  },
+  {
+   "steps": 100000,
+   "worst_abs_error_20_paths": 2.043559628628344e-06
+  }
+ ],
+ "t1_weighted": [
+  {
+   "L": 2,
+   "w": 0.5,
+   "steps": 200000,
+   "error": 3.2601866628567677e-07
+  },
+  {
+   "L": 3,
+   "w": 0.3333333333333333,
+   "steps": 200000,
+   "error": 8.129045997451456e-08
+  },
+  {
+   "L": 4,
+   "w": 0.25,
+   "steps": 200000,
+   "error": -3.094740467224355e-07
+  },
+  {
+   "L": 2,
+   "w": 0.3,
+   "steps": 200000,
+   "error": 4.143138015999526e-08
+  },
+  {
+   "L": 3,
+   "w": 0.5,
+   "steps": 200000,
+   "error": -1.473714621669231e-06
+  },
+  {
+   "L": 1.5,
+   "w": 0.6666666666666666,
+   "steps": 200000,
+   "error": 1.3491347475302895e-07
+  }
+ ],
+ "t1_stableswap": [
+  {
+   "alpha": 2.0,
+   "A": 0.5,
+   "sim": -1.3411560588216593,
+   "formula": -1.3411530569927523,
+   "error": -3.0018289070010695e-06,
+   "centre_8ell_grid": 2.000000090000185,
+   "centre_weight": 0.49999999999999994,
+   "centre_8ell_difference": 2.0000000000242046,
+   "centre_8ell_closed_form": 2.0
+  },
+  {
+   "alpha": 10.0,
+   "A": 2.5,
+   "sim": -0.9697498516184276,
+   "formula": -0.9697477541395336,
+   "error": -2.0974788940142375e-06,
+   "centre_8ell_grid": 5.9999743502830825,
+   "centre_weight": 0.4999999999999999,
+   "centre_8ell_difference": 5.99999999288947,
+   "centre_8ell_closed_form": 6.0
+  },
+  {
+   "alpha": 40.0,
+   "A": 10.0,
+   "sim": -1.1775068963468318,
+   "formula": -1.1774893410314178,
+   "error": -1.755531541403066e-05,
+   "centre_8ell_grid": 20.99849297352239,
+   "centre_weight": 0.49999999999999983,
+   "centre_8ell_difference": 20.9999995816168,
+   "centre_8ell_closed_form": 21.0
+  }
+ ],
+ "t2_step_closed_form": {
+  "cases": 20000,
+  "seed": 7,
+  "worst_abs_error": 4.440892098500626e-16,
+  "smallest_loss": 1.2458922782343507e-12
+ },
+ "t2_exact_oracle": [
+  {
+   "L": 1.5,
+   "rho": 0.99,
+   "sim": 0.9849615361854382,
+   "closed_form": 0.9849615361854385,
+   "loss": 3.846381456162895e-05,
+   "second_order": 3.750000000000007e-05,
+   "price_response": 2.005128508608221,
+   "price_ratio_closed_form": 0.9799487149139179
+  },
+  {
+   "L": 1.5,
+   "rho": 0.999,
+   "sim": 0.998499624059938,
+   "closed_form": 0.998499624059938,
+   "loss": 3.7594006196961516e-07,
+   "second_order": 3.750000000000007e-07,
+   "price_response": 2.0005012534162185,
+   "price_ratio_closed_form": 0.9979994987465839
+  },
+  {
+   "L": 1.5,
+   "rho": 1.001,
+   "sim": 1.0014996259349522,
+   "closed_form": 1.0014996259349527,
+   "loss": 3.7406504760362225e-07,
+   "second_order": 3.749999999999174e-07,
+   "price_response": 1.9995012466034172,
+   "price_ratio_closed_form": 1.0019995012466034
+  },
+  {
+   "L": 1.5,
+   "rho": 1.01,
+   "sim": 1.0149634126751725,
+   "closed_form": 1.0149634126751723,
+   "loss": 3.658732482758609e-05,
+   "second_order": 3.750000000000007e-05,
+   "price_response": 1.9951216900229811,
+   "price_ratio_closed_form": 1.0199512169002298
+  },
+  {
+   "L": 2.0,
+   "rho": 0.99,
+   "sim": 0.9797893802933455,
+   "closed_form": 0.9797893802933457,
+   "loss": 0.00021061970665448015,
+   "second_order": 0.00020000000000000036,
+   "price_response": 3.03159295599815,
+   "price_ratio_closed_form": 0.9696840704400185
+  },
+  {
+   "L": 2.0,
+   "rho": 0.999,
+   "sim": 0.9979979899416276,
+   "closed_form": 0.9979979899416275,
+   "loss": 2.010058372414747e-06,
+   "second_order": 2.0000000000000037e-06,
+   "price_response": 3.003015087558622,
+   "price_ratio_closed_form": 0.9969969849124414
+  },
+  {
+   "L": 2.0,
+   "rho": 1.001,
+   "sim": 1.0019980099423669,
+   "closed_form": 1.0019980099423675,
+   "loss": 1.9900576329057174e-06,
+   "second_order": 1.9999999999995595e-06,
+   "price_response": 2.997014913551307,
+   "price_ratio_closed_form": 1.002997014913551
+  },
+  {
+   "L": 2.0,
+   "rho": 1.01,
+   "sim": 1.0198094546523246,
+   "closed_form": 1.0198094546523249,
+   "loss": 0.0001905453476753749,
+   "second_order": 0.00020000000000000036,
+   "price_response": 2.9714181978486938,
+   "price_ratio_closed_form": 1.029714181978487
+  },
+  {
+   "L": 3.0,
+   "rho": 0.99,
+   "sim": 0.9686140661634504,
+   "closed_form": 0.9686140661634508,
+   "loss": 0.0013859338365493912,
+   "second_order": 0.0012000000000000023,
+   "price_response": 5.230988972758272,
+   "price_ratio_closed_form": 0.9476901102724177
+  },
+  {
+   "L": 3.0,
+   "rho": 0.999,
+   "sim": 0.9969878414959599,
+   "closed_form": 0.9969878414959599,
+   "loss": 1.2158504040016282e-05,
+   "second_order": 1.2000000000000022e-05,
+   "price_response": 5.020264173400175,
+   "price_ratio_closed_form": 0.9949797358266003
+  },
+  {
+   "L": 3.0,
+   "rho": 1.001,
+   "sim": 1.0029881535824154,
+   "closed_form": 1.0029881535824154,
+   "loss": 1.1846417584226998e-05,
+   "second_order": 1.1999999999997358e-05,
+   "price_response": 4.980255970692953,
+   "price_ratio_closed_form": 1.004980255970692
+  },
+  {
+   "L": 3.0,
+   "rho": 1.01,
+   "sim": 1.028935042118702,
+   "closed_form": 1.028935042118702,
+   "loss": 0.001064957881298234,
+   "second_order": 0.0012000000000000023,
+   "price_response": 4.822507019783724,
+   "price_ratio_closed_form": 1.0482250701978368
+  }
+ ],
+ "t2_drag": [
+  {
+   "case": "exact oracle, zero fee",
+   "steps": 100000,
+   "paths": 4,
+   "fee_over_step": 0,
+   "oracle_steps": 0,
+   "drag_over_qv": 0.75003001500769,
+   "standard_error": 1.4177676899873027e-05
+  },
+  {
+   "case": "smooth oracle (30 steps), zero fee",
+   "steps": 200000,
+   "paths": 8,
+   "fee_over_step": 0,
+   "oracle_steps": 30,
+   "drag_over_qv": 0.37076088319132305,
+   "standard_error": 0.0021687957362587994
+  },
+  {
+   "case": "smooth oracle (100 steps), zero fee",
+   "steps": 200000,
+   "paths": 8,
+   "fee_over_step": 0,
+   "oracle_steps": 100,
+   "drag_over_qv": 0.3781397112454217,
+   "standard_error": 0.0033547768128751616
+  },
+  {
+   "case": "smooth oracle (300 steps), zero fee",
+   "steps": 200000,
+   "paths": 8,
+   "fee_over_step": 0,
+   "oracle_steps": 300,
+   "drag_over_qv": 0.3752909453040282,
+   "standard_error": 0.008537223194894434
+  },
+  {
+   "case": "exact oracle, fee 0.5 steps",
+   "steps": 50000,
+   "paths": 8,
+   "fee_over_step": 0.5,
+   "oracle_steps": 0,
+   "drag_over_qv": 0.5188184807146798,
+   "standard_error": 0.0008871391153643464,
+   "approximation": 0.5428932188134525
+  },
+  {
+   "case": "exact oracle, fee 1 step",
+   "steps": 50000,
+   "paths": 8,
+   "fee_over_step": 1,
+   "oracle_steps": 0,
+   "drag_over_qv": 0.43390892253450664,
+   "standard_error": 0.0009909798537862968,
+   "approximation": 0.4571067811865476
+  },
+  {
+   "case": "exact oracle, fee 2 steps",
+   "steps": 50000,
+   "paths": 8,
+   "fee_over_step": 2,
+   "oracle_steps": 0,
+   "drag_over_qv": 0.36443313928345716,
+   "standard_error": 0.0013419464537808314,
+   "approximation": 0.3806019374818707
+  },
+  {
+   "case": "exact oracle, fee 4 steps",
+   "steps": 50000,
+   "paths": 8,
+   "fee_over_step": 4,
+   "oracle_steps": 0,
+   "drag_over_qv": 0.31250889361053813,
+   "standard_error": 0.0019269151774698463,
+   "approximation": 0.32511055241116743
+  },
+  {
+   "case": "exact oracle, fee 8 steps",
+   "steps": 50000,
+   "paths": 8,
+   "fee_over_step": 8,
+   "oracle_steps": 0,
+   "drag_over_qv": 0.2907611151421301,
+   "standard_error": 0.003053005516044528,
+   "approximation": 0.29060515157080613
+  },
+  {
+   "case": "exact oracle, fee 16 steps",
+   "steps": 50000,
+   "paths": 8,
+   "fee_over_step": 16,
+   "oracle_steps": 0,
+   "drag_over_qv": 0.2646373923301441,
+   "standard_error": 0.006025394481399509,
+   "approximation": 0.2711618561623968
+  },
+  {
+   "case": "smooth oracle (30 steps), fee 4 steps",
+   "steps": 100000,
+   "paths": 16,
+   "fee_over_step": 4,
+   "oracle_steps": 30,
+   "drag_over_qv": 0.2729158688531243,
+   "standard_error": 0.002678277165045566
+  },
+  {
+   "case": "smooth oracle (30 steps), fee 8 steps",
+   "steps": 100000,
+   "paths": 16,
+   "fee_over_step": 8,
+   "oracle_steps": 30,
+   "drag_over_qv": 0.269868241618485,
+   "standard_error": 0.003241111885169294
+  },
+  {
+   "case": "smooth oracle (30 steps), fee 16 steps",
+   "steps": 100000,
+   "paths": 16,
+   "fee_over_step": 16,
+   "oracle_steps": 30,
+   "drag_over_qv": 0.2641101465435686,
+   "standard_error": 0.0044299218231184
+  }
+ ]
+}
